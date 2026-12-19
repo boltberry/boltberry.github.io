@@ -1,0 +1,45 @@
+<svg viewBox="38 30 190 190" xmlns="http://www.w3.org/2000/svg">
+  <title>Bolt, the Boltberry mascot</title>
+  <defs>
+    <radialGradient id="mbody" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#ff4f9a"/><stop offset=".55" stop-color="#d61f69"/><stop offset="1" stop-color="#8e1150"/></radialGradient>
+    <linearGradient id="mleaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+    <linearGradient id="mgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#e0a200"/></linearGradient>
+  </defs>
+  <!-- legs and trainers -->
+  <path d="M100 196v18M140 196v18" stroke="#8e1150" stroke-width="9" stroke-linecap="round"/>
+  <path d="M84 214c0-7 8-10 18-10s14 4 14 10z" fill="#2a1a46"/>
+  <path d="M124 214c0-6 4-10 14-10s18 3 18 10z" fill="#2a1a46"/>
+  <path d="M86 211h28M126 211h28" stroke="#fcd34d" stroke-width="3" stroke-linecap="round"/>
+  <!-- left arm on hip -->
+  <path d="M66 140c-18 4-22 22-8 28" fill="none" stroke="#8e1150" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="60" cy="168" r="8" fill="#ff4f9a"/>
+  <!-- right arm waving -->
+  <path d="M172 128c16-8 24-26 22-42" fill="none" stroke="#8e1150" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="194" cy="82" r="10" fill="#ff4f9a"/>
+  <path d="M206 68q6 4 6 12M212 60q9 7 9 20" fill="none" stroke="#fcd34d" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- leaves and stalk -->
+  <path d="M120 62c-6-16-22-26-40-24 4 18 20 28 40 24z" fill="url(#mleaf)"/>
+  <path d="M120 62c8-18 26-26 44-21-6 18-24 26-44 21z" fill="url(#mleaf)"/>
+  <path d="M120 66V44" stroke="#0f766e" stroke-width="7" stroke-linecap="round"/>
+  <!-- body -->
+  <circle cx="120" cy="134" r="66" fill="url(#mbody)"/>
+  <ellipse cx="92" cy="104" rx="15" ry="9" fill="#fff" opacity=".28" transform="rotate(-35 92 104)"/>
+  <!-- berry seeds -->
+  <g fill="#ff8fbd" opacity=".55"><circle cx="78" cy="150" r="3"/><circle cx="164" cy="150" r="3"/><circle cx="150" cy="100" r="3"/><circle cx="90" cy="176" r="3"/><circle cx="152" cy="178" r="3"/></g>
+  <!-- eyes -->
+  <ellipse cx="100" cy="124" rx="15" ry="18" fill="#fff"/>
+  <ellipse cx="140" cy="124" rx="15" ry="18" fill="#fff"/>
+  <circle cx="103" cy="128" r="8.5" fill="#2a1a46"/>
+  <circle cx="137" cy="128" r="8.5" fill="#2a1a46"/>
+  <circle cx="106" cy="124" r="3" fill="#fff"/>
+  <circle cx="140" cy="124" r="3" fill="#fff"/>
+  <path d="M86 100q12-8 26 0M128 100q14-8 26 0" fill="none" stroke="#2a1a46" stroke-width="4" stroke-linecap="round"/>
+  <!-- cheeks and smile -->
+  <ellipse cx="82" cy="152" rx="8" ry="5" fill="#ff9ec4" opacity=".8"/>
+  <ellipse cx="158" cy="152" rx="8" ry="5" fill="#ff9ec4" opacity=".8"/>
+  <path d="M104 152q16 18 32 0" fill="#5a1235" stroke="#2a1a46" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 158q10 6 20 0" fill="#ff6fa3"/>
+  <!-- lightning badge -->
+  <circle cx="120" cy="184" r="13" fill="url(#mgold)" stroke="#fff" stroke-width="3"/>
+  <path d="M123 175l-8 11h5l-2 8 9-12h-5l2-7z" fill="#2a1a46"/>
+</svg>
