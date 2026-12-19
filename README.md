@@ -14,6 +14,8 @@ Your app company's website: a home page showing all your apps, a privacy policy 
 | `privacy/sock-monster-laundromat.html` | Sock Monster Laundromat privacy policy |
 | `privacy/suitcase-stories.html` | Suitcase Stories privacy policy |
 | `privacy/kettle-cove.html` | Kettle Cove privacy policy |
+| `privacy/keeper-of-the-light.html` | Keeper of the Light privacy policy |
+| `privacy/pigeon-post-rush.html` | Pigeon Post Rush privacy policy (written for a game children may play) |
 | `app-ads.txt` | Tells AdMob your apps' ads are really yours (publisher `pub-5605973139333455`) |
 | `404.html`, `robots.txt` | "Page not found" page and search-engine settings |
 | `img/` | Logo, app icons and screenshots |

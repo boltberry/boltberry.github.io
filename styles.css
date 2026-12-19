@@ -46,6 +46,8 @@ a { color: var(--berry); }
 .hero-art .c4 { bottom: 4%; right: 6%; transform: rotate(-7deg); animation: bob 6.2s ease-in-out -4s infinite; }
 .hero-art .c5 { bottom: -6%; left: 40%; transform: rotate(-5deg); animation: bob 5.8s ease-in-out -5s infinite; }
 .hero-art .c6 { top: -4%; left: 42%; transform: rotate(6deg); animation: bob 6.4s ease-in-out -2.5s infinite; }
+.hero-art .c7 { top: 46%; right: -4%; transform: rotate(-6deg); animation: bob 6.1s ease-in-out -3.5s infinite; }
+.hero-art .c8 { top: 44%; left: -4%; transform: rotate(7deg); animation: bob 5.9s ease-in-out -4.5s infinite; }
 @keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
 
 /* sections */
@@ -133,6 +135,8 @@ footer a:hover { color: var(--berry); }
   .hero-art { min-height: 260px; order: -1; }
   .hero-art .berry { width: 200px; }
   .hero-art .chip { width: 58px; height: 58px; border-radius: 16px; }
+  .hero-art .c7 { right: 2%; }
+  .hero-art .c8 { left: 2%; }
   .nav a { padding: 8px 10px; font-size: 15px; }
   .nav a.hide-sm { display: none; }
   .apps, .vgrid, .team { grid-template-columns: 1fr; }
