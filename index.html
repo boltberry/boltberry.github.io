@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boltberry · Apps that zap</title>
-<meta name="description" content="Boltberry makes small, fast, fun apps and games for Android: MailZapNow, Cowboy Scaffolder, Cowboy Scaffolder: Top Out!, Sock Monster Laundromat, Suitcase Stories and Kettle Cove.">
+<meta name="description" content="Boltberry makes small, fast, fun apps and games for Android: MailZapNow, Cowboy Scaffolder, Cowboy Scaffolder: Top Out!, Sock Monster Laundromat, Suitcase Stories, Kettle Cove and Keeper of the Light.">
 <meta name="theme-color" content="#2a1a46">
 <link rel="icon" href="img/boltberry-icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/boltberry-icon-512.png">
@@ -13,8 +13,12 @@
 <meta property="og:image" content="img/boltberry-share.jpg">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="christmas.css"><!-- XMAS -->
 </head>
 <body>
+
+<!-- XMAS: greeting ribbon -->
+<div class="xmas-bar">🎄 Merry Christmas and a Happy New Year from <b>Boltberry</b>! Thank you for playing. 🎁</div>
 
 <header class="top">
   <div class="wrap">
@@ -39,13 +43,14 @@
       </div>
     </div>
     <div class="hero-art" aria-hidden="true">
-      <img class="berry" src="img/boltberry-icon.svg" alt="">
+      <div class="xmas-berry"><img class="berry" src="img/boltberry-icon.svg" alt=""><img class="xmas-hat" src="img/santa-hat.svg" alt=""></div><!-- XMAS: berry with Santa hat -->
       <div class="chip c1"><img src="img/mailzapnow-icon.png" alt=""></div>
       <div class="chip c2"><img src="img/cowboy-scaffolder-icon.png" alt=""></div>
       <div class="chip c3"><img src="img/top-out-icon.png" alt=""></div>
       <div class="chip c4"><img src="img/sock-monster-icon.png" alt=""></div>
       <div class="chip c5"><img src="img/suitcase-stories-icon.png" alt=""></div>
       <div class="chip c6"><img src="img/kettle-cove-icon.png" alt=""></div>
+      <div class="chip c7"><img src="img/keeper-of-the-light-icon.png" alt=""></div>
     </div>
   </div>
 </section>
@@ -55,6 +60,15 @@
     <div class="kicker">Our apps</div>
     <h2>Made by Boltberry</h2>
     <p class="intro">A growing family of quick, handy and fun apps. Every one is free to download.</p>
+
+    <!-- XMAS: Christmas message -->
+    <div class="xmas-card">
+      <div class="tree" aria-hidden="true">🎄</div>
+      <div>
+        <h3>Happy Christmas from Boltberry!</h3>
+        <p>Thank you for playing our games this year. Have a wonderful Christmas, and a happy, fun-filled New Year. There's plenty more coming in 2027!</p>
+      </div>
+    </div>
 
     <div class="apps">
       <article class="app">
@@ -176,6 +190,26 @@
           </div>
         </div>
       </article>
+
+      <article class="app">
+        <div class="shot landscape" style="background:#0e2648"><img src="img/keeper-of-the-light-shot.jpg" alt="Keeper of the Light: a lighthouse beam guiding little boats home past rocks on a dark night, with paper lanterns on the water"></div>
+        <div class="body">
+          <div class="head">
+            <img class="icon" src="img/keeper-of-the-light-icon.png" alt="Keeper of the Light icon">
+            <div><span class="tag game">Game</span><h3>Keeper of the <span style="color:var(--berry)">Light</span></h3></div>
+          </div>
+          <p>Swing the lighthouse beam to guide little boats safely home through the dark. Watch out for rocks, fog, storms, whirlpools and the odd ghost ship.</p>
+          <ul>
+            <li>42 levels in 7 chapters, then Endless Sea</li>
+            <li>Icebergs, whales, coral reefs and a Lantern Festival</li>
+            <li>Harbour Shop with upgrades and lighthouse paints</li>
+          </ul>
+          <div class="actions">
+            <span class="play soon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 3.5v17l9.5-8.5zm11 7l2.6 1.5L15 13.5 13 12zM5.5 2.3l9.8 5.6-2 2zm0 19.4l7.8-7.6 2 2z"/></svg><span><small>Coming soon to</small>Google Play</span></span>
+            <a class="small-link" href="privacy/keeper-of-the-light.html">Privacy policy</a>
+          </div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -199,7 +233,7 @@
       <div class="v">
         <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg></div>
         <h3>Fair adverts</h3>
-        <p>Our games are free. Optional adverts unlock extras, and only when you choose to watch them.</p>
+        <p>Our games are free. Some show a small banner while you play, and adverts that unlock extras are always your choice.</p>
       </div>
       <div class="v">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div>
@@ -245,6 +279,7 @@
       <a href="privacy/sock-monster-laundromat.html">Sock Monster privacy</a>
       <a href="privacy/suitcase-stories.html">Suitcase Stories privacy</a>
       <a href="privacy/kettle-cove.html">Kettle Cove privacy</a>
+      <a href="privacy/keeper-of-the-light.html">Keeper of the Light privacy</a>
     </nav>
   </div>
 </footer>
