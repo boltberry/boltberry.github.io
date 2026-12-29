@@ -12,7 +12,6 @@ Your app company's website: a home page showing all your apps, a privacy policy 
 | `privacy/cowboy-scaffolder.html` | Cowboy Scaffolder privacy policy |
 | `privacy/cowboy-scaffolder-top-out.html` | Top Out privacy policy |
 | `privacy/sock-monster-laundromat.html` | Sock Monster Laundromat privacy policy |
-| `privacy/suitcase-stories.html` | Suitcase Stories privacy policy |
 | `privacy/kettle-cove.html` | Kettle Cove privacy policy |
 | `privacy/keeper-of-the-light.html` | Keeper of the Light privacy policy |
 | `privacy/pigeon-post-rush.html` | Pigeon Post Rush privacy policy (written for a game children may play) |
