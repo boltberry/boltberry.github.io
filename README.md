@@ -6,7 +6,7 @@ Your app company's website: a home page showing all your apps, a privacy policy 
 ## What's in the folder
 | File | What it is |
 |---|---|
-| `index.html` | Home page: hero, the 6 apps, About, Contact |
+| `index.html` | Home page: hero, the 12 apps, About, Contact |
 | `styles.css` | The look (Boltberry pink, purple and gold) |
 | `privacy/mailzapnow.html` | MailZapNow privacy policy |
 | `privacy/cowboy-scaffolder.html` | Cowboy Scaffolder privacy policy |
@@ -16,6 +16,10 @@ Your app company's website: a home page showing all your apps, a privacy policy 
 | `privacy/kettle-cove.html` | Kettle Cove privacy policy |
 | `privacy/keeper-of-the-light.html` | Keeper of the Light privacy policy |
 | `privacy/pigeon-post-rush.html` | Pigeon Post Rush privacy policy (written for a game children may play) |
+| `privacy/sumo-hamsters.html` | Sumo Hamsters privacy policy (written for a game children may play) |
+| `privacy/toddler-tornado.html` | Toddler Tornado privacy policy (written for a game children may play) |
+| `privacy/conga-crashers.html` | Conga Crashers privacy policy (written for a game children may play) |
+| `privacy/the-other-side-of-the-glass.html` | The Other Side of the Glass privacy policy (written for a game children may play) |
 | `app-ads.txt` | Tells AdMob your apps' ads are really yours (publisher `pub-5605973139333455`) |
 | `404.html`, `robots.txt` | "Page not found" page and search-engine settings |
 | `img/` | Logo, app icons and screenshots |
