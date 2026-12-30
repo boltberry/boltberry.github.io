@@ -71,6 +71,7 @@ h2 { font-size: clamp(32px, 4.5vw, 46px); line-height: 1.1; letter-spacing: -.03
 .app .icon { width: 72px; height: 72px; border-radius: 20px; border: 4px solid var(--white); box-shadow: 0 10px 20px -8px rgba(42, 26, 70, .5); object-fit: cover; background: var(--white); flex: none; }
 .tag { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; margin-bottom: 4px; }
 .tag.game { background: #fff1c7; color: #8a5a00; }
+.tag.beta { background: #12805c; color: var(--white); }
 .tag.tool { background: #d7f3ef; color: var(--leaf); }
 .app h3 { margin: 0; font-size: 22px; letter-spacing: -.02em; line-height: 1.15; font-weight: 900; }
 .app p { margin: 0; color: var(--ink-soft); }
@@ -81,6 +82,8 @@ h2 { font-size: clamp(32px, 4.5vw, 46px); line-height: 1.1; letter-spacing: -.03
 .play { display: inline-flex; align-items: center; gap: 10px; background: var(--ink); color: var(--white); text-decoration: none; padding: 9px 16px 9px 12px; border-radius: 12px; font-weight: 800; font-size: 14px; line-height: 1.1; }
 .play small { display: block; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .75; }
 .play svg { width: 22px; height: 22px; flex: none; }
+.play.beta { background: #12805c; }
+.play.beta small { opacity: .95; }
 .play.soon { background: #ebe5f2; color: var(--ink-soft); }
 .small-link { font-weight: 700; font-size: 14px; text-decoration: none; }
 .small-link:hover { text-decoration: underline; }
